@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>和の繊細さ × パリの余白 - Café Blanc</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <img src="images/logo.png" alt="Café Blanc">
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#concept">コンセプト</a></li>
+                <li><a href="#products">商品紹介</a></li>
+                <li><a href="#location">店舗情報</a></li>
+                <li><a href="#contact">お問い合わせ</a></li>
+            </ul>
+        </nav>
+        <div class="hero">
+            <h1 class="hero-title">和の繊細さ × パリの余白</h1>
+            <p class="hero-subtitle">余白を愛する人の喫茶店</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="concept" class="concept">
+            <div class="container">
+                <h2 class="section-title">コンセプト</h2>
+                <div class="concept-content">
+                    <div class="concept-text">
+                        <p>伝統的な和の美意識とパリのモダンな感性が出会う場所。<br>
+                            時間がゆっくりと流れる空間で、厳選された和菓子と香り高いコーヒーをお楽しみください。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="products" class="products">
+            <div class="container">
+                <h2 class="section-title">商品紹介</h2>
+                <div class="product-category wagashi">
+                    <h3>季節の和菓子</h3>
+                    <div class="product-grid">
+                        <div class="product-item">
+                            <div class="product-image">
+                                <img src="images/products/wagashi-spring.jpg" alt="春霞 - 桜の和菓子">
+                            </div>
+                            <h4>春霞</h4>
+                            <p>桜の風味と優しい甘みが調和した季節限定の一品</p>
+                        </div>
+                        <div class="product-item">
+                            <div class="product-image">
+                                <img src="images/products/wagashi-summer.jpg" alt="涼月 - 水まんじゅう">
+                            </div>
+                            <h4>涼月</h4>
+                            <p>夏の暑さを忘れる爽やかな水まんじゅう</p>
+                        </div>
+                        <div class="product-item">
+                            <div class="product-image">
+                                <img src="images/products/wagashi-autumn.jpg" alt="紅葉 - 秋の和菓子">
+                            </div>
+                            <h4>紅葉</h4>
+                            <p>秋の彩りを表現した上品な味わい</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-category coffee">
+                    <h3>厳選コーヒー</h3>
+                    <div class="product-grid">
+                        <div class="product-item">
+                            <div class="product-image">
+                                <img src="images/products/coffee-ethiopia.jpg" alt="エチオピア イルガチェフェ">
+                            </div>
+                            <h4>エチオピア イルガチェフェ</h4>
+                            <p>華やかな香りと繊細な酸味が特徴</p>
+                        </div>
+                        <div class="product-item">
+                            <div class="product-image">
+                                <img src="images/products/coffee-guatemala.jpg" alt="グアテマラ アンティグア">
+                            </div>
+                            <h4>グアテマラ アンティグア</h4>
+                            <p>チョコレートのような甘みとコク</p>
+                        </div>
+                        <div class="product-item">
+                            <div class="product-image">
+                                <img src="images/products/coffee-blend.jpg" alt="ブレンド 余白">
+                            </div>
+                            <h4>ブレンド 余白</h4>
+                            <p>和菓子に寄り添うオリジナルブレンド</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="location" class="location">
+            <div class="container">
+                <h2 class="section-title">店舗情報</h2>
+                <div class="location-content">
+                    <div class="location-image"></div>
+                    <div class="location-info">
+                        <h3>Café Blanc</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> 東京都渋谷区代官山町XX-XX</p>
+                        <p><i class="fas fa-clock"></i> 営業時間: 11:00-20:00（L.O. 19:30）</p>
+                        <p><i class="fas fa-calendar"></i> 定休日: 水曜日</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">お問い合わせ</h2>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">お名前</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">メールアドレス</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">メッセージ</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">送信する</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="images/logo.png" alt="Café Blanc">
+                </div>
+                <div class="footer-links">
+                    <ul>
+                        <li><a href="#concept">コンセプト</a></li>
+                        <li><a href="#products">商品紹介</a></li>
+                        <li><a href="#location">店舗情報</a></li>
+                        <li><a href="#contact">お問い合わせ</a></li>
+                    </ul>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2024 Café Blanc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div class="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
